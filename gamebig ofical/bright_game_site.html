@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Игровой сайт</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff4d4d, #ffb84d, #4dff4d, #4db8ff, #b84dff);
+      background-size: 400% 400%;
+      animation: gradient 12s ease infinite;
+      color: white;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .top-download-btn {
+      display: block;
+      width: fit-content;
+      margin: 20px auto 30px auto;
+      padding: 12px 25px;
+      background: #000;
+      color: #fff;
+      font-size: 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: .2s;
+    }
+
+    .top-download-btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    p, ul {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .about {
+      margin-top: 40px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .game-card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .game-card h2 {
+      margin-bottom: 20px;
+    }
+
+    #downloads {
+      margin-top: 60px;
+      padding: 20px;
+      background: rgba(0,0,0,0.45);
+      border-radius: 20px;
+    }
+
+    .download-block {
+      margin-top: 20px;
+      padding: 15px;
+      background: rgba(0,0,0,0.4);
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .version {
+      margin-bottom: 10px;
+    }
+
+    .download-btn {
+      padding: 12px 20px;
+      background: #00c3ff;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      display: block;
+      margin: 10px auto;
+      width: 70%;
+    }
+
+    .download-btn:hover {
+      background: #009fd1;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Добро пожаловать на наш сайт!</h1>
+
+    <a href="#downloads" class="top-download-btn">⬇️ Скачать игры</a>
+
+    <p>Мы рады видеть вас среди наших пользователей. Здесь вы найдете увлекательные игры на любой вкус.</p>
+
+    <p><strong>Наши преимущества:</strong></p>
+    <ul>
+      <li>Регулярные обновления: Мы постоянно работаем над новыми функциями и улучшениями.</li>
+      <li>Удобный интерфейс: Вы легко найдете и скачаете нужные игры.</li>
+    </ul>
+
+    <p>Не забудьте скачать наши игры на Android и поддержать нас лайком. Это помогает нам развиваться и выпускать новые проекты.</p>
+
+    <section class="about">
+      <h2 style="text-align:center; margin-bottom:15px;">О нас</h2>
+      <p>Мы — команда энтузиастов, создающая игровые проекты для Android. Мы стремимся дарить яркие эмоции и постоянно улучшаем наши игры. В будущем мы планируем расширить жанры и выпустить ещё больше интересных проектов.</p>
+    </section>
+
+    <section id="downloads">
+      <h2 style="text-align:center; margin-bottom:20px;">Скачивание игр</h2>
+
+      <div class="games-grid">
+
+        <div class="game-card">
+          <h2>Horror Podliva</h2>
+          <div class="download-block">
+            <h3>Версия 1.1</h3>
+            <a class="download-btn" href="horror_1.1.apk" download>Скачать APK для Android</a>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <h2>SteelWar</h2>
+          <div class="download-block">
+            <h3>Test Version</h3>
+            <a class="download-btn" href="steelwar_test.apk" download>Скачать APK для Android</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
